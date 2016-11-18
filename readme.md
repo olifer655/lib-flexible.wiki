@@ -1,13 +1,6 @@
 ### 使用
-`<meta name="format-detection" content="telephone=no, email=no">`
 
-OR
-
-`<meta name="flexible" content="telephone=no, email=no">`
-
-OR
-
-没有特殊注明的情况下：
+没有特殊meta注明的情况下：
 
 * iOS下，对于2和3的屏，用2倍(dpr = 2)的方案，其余的用1(dpr = 1)倍方案
 * 其他设备下，仍旧使用1(dpr = 1)倍的方案
