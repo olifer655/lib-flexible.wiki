@@ -13,8 +13,11 @@ OR
 * 其他设备下，仍旧使用1(dpr = 1)倍的方案
 
 最终目的：在页面中创建meta元素
+
 let scale = 1/window.devicePixelRatio;
+
 let width = dpr * window.document.documentElement.getBoundingClientRect().width;
+
 let rem = width / 10;
 
 ```
