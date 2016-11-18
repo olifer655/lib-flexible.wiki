@@ -14,13 +14,11 @@ OR
 
 最终目的：在页面中创建meta元素
 
+```
 let scale = 1/window.devicePixelRatio;
-
 let width = dpr * window.document.documentElement.getBoundingClientRect().width;
-
 let rem = width / 10;
 
-```
 <meta name="flexible" content="initial-scale=scale" maximum-scale=scale  minimum-scale=scale>
 
 window.document.style.fontSize = rem + 'px';
